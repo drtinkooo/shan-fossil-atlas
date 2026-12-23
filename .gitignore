@@ -1,0 +1,7 @@
+# Source papers stay on the local computer. Several are under full copyright
+# or state no licence. papers/README.md links to every one of them.
+papers/*.pdf
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

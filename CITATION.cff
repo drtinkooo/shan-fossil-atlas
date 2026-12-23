@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the original papers for any fossil, photo or measurement. To cite the atlas itself, use this entry."
+title: "Atlas of Fossils of Shan State, Myanmar"
+type: dataset
+authors:
+  - alias: drtinkooo
+url: "https://drtinkooo.github.io/shan-fossil-atlas/"
+repository-code: "https://github.com/drtinkooo/shan-fossil-atlas"
+date-released: 2026-12-23
+version: 1.0.0
